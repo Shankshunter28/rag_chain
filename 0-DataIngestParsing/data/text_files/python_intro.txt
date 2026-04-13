@@ -1,0 +1,2 @@
+Artificial Intelligence
+    Artificial intelligence is transforming the way we interact with technology. From chatbots to recommendation systems, AI helps automate tasks and improve decision-making. In recent years, retrieval-augmented generation (RAG) has become popular for combining external knowledge with language models. This approach allows systems to provide more accurate and context-aware answers, making it useful for applications like question answering, document search, and personalized assistants.
